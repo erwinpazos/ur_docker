@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>ur_gripper_moveit_config</name>
+  <version>0.1.0</version>
+  <description>MoveIt and Bringup config for UR + Robotiq gripper (mock hardware capable).</description>
+
+  <maintainer email="user@example.com">maintainer</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- Launch & xacro -->
+  <depend>launch</depend>
+  <depend>launch_ros</depend>
+  <depend>xacro</depend>
+
+  <!-- MoveIt config utils -->
+  <depend>moveit_configs_utils</depend>
+
+  <!-- Robot descriptions used by xacro -->
+  <depend>ur_description</depend>
+  <depend>robotiq_description</depend>
+
+  <!-- Driver (used in start_robot.launch.py) -->
+  <depend>ur_robot_driver</depend>
+
+  <!-- Rviz for visualization (optional but used in launch) -->
+  <depend>rviz2</depend>
+
+  <export>
+  </export>
+</package>
